@@ -1,0 +1,12 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    - prefer_final_locals
+    - prefer_single_quotes
+    - unawaited_futures
+
+analyzer:
+  exclude:
+    - lib/src/embed_script.g.dart
+    - build/**
