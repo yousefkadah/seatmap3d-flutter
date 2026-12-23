@@ -1,3 +1,6 @@
+> **This package is now Seat3DMap.** Use [seat3dmap-flutter](https://github.com/yousefkadah/seat3dmap-flutter). Install `seat3dmap` from [pub.dev](https://pub.dev/packages/seat3dmap).
+> This repository is no longer updated, and its versions don't work with today's widget.
+
 # seatmap3d
 
 The SeatMap3D 3D "view from your seat" picker for Flutter apps on iOS and Android, through `webview_flutter`.
